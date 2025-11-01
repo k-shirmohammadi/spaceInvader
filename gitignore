@@ -1,0 +1,18 @@
+# Processing / general
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+bin/
+build/
+build-tmp/
+application.linux*
+application.windows*
+application.macosx*
+out/
+*.class
+
+# OS
+Icon?
